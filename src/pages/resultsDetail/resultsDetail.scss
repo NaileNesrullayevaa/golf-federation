@@ -1,0 +1,28 @@
+
+.results-detail .ant-table {
+  border-radius: 0 !important;           
+  overflow: hidden;                       
+  background-color: white;
+  overflow-x: scroll;
+}
+
+
+.results-detail .ant-table-thead > tr > th {
+
+  &::before{
+    display: none !important;
+  }    
+}
+
+
+.results-detail .ant-table-thead > tr > th {
+  border-bottom: 2px solid black !important;
+}
+
+.results-detail .ant-table-tbody > tr > td {
+  border-bottom: 2px solid black !important;
+}
+.results-detail .ant-table-tbody > tr > td {
+  font-size: 20px !important;
+  font-weight: 600;
+}

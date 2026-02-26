@@ -1,0 +1,57 @@
+.news {
+    h2 {
+        position: relative;
+        display: inline-block;
+        padding-bottom: 10px;
+        &::before {
+            content: '';
+            position: absolute;
+            width: 60%;
+            bottom: 0;
+            left: 0;
+            height: 2px;
+            background-color: #7DC143;
+            transition: 0.3s ease;
+            display: block;
+            margin-top: 8px;
+        }
+    }
+}
+.more {
+    h2 {
+        position: relative;
+        display: inline-block;
+        padding-bottom: 10px;
+        &::before {
+            content: '';
+            position: absolute;
+            width: 120%;
+            bottom: 0;
+            left: 0;
+            height: 2px;
+            background-color: #7DC143;
+            transition: 0.3s ease;
+            display: block;
+            margin-top: 8px;
+        }
+    }
+}
+.sponsor{
+    h2 {
+        position: relative;
+        display: inline-block;
+        padding-bottom: 10px;
+        &::before {
+            content: '';
+            position: absolute;
+            width: 40%;
+            bottom: 0;
+            left: 0;
+            height: 2px;
+            background-color: #7DC143;
+            transition: 0.3s ease;
+            display: block;
+            margin-top: 8px;
+        }
+    }
+}
